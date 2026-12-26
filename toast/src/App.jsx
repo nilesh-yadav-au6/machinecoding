@@ -1,13 +1,19 @@
 import "./App.css";
 import useNotification from "./hook/useNotification";
+import Counter from "./components/Counter";
+import TicTacToe from "./components/TicTocToe";
+import UseSync from "./components/UseSyncExternalExample";
 
 function App() {
-  const { NotificationComponent, triggerNotification } =
-    useNotification("top-right");
+  // const { NotificationComponent, triggerNotification } =
+  //   useNotification("top-right");
 
   return (
     <>
-      {NotificationComponent}
+    <UseSync />
+      {/* <Counter /> */}
+      {/* <TicTacToe />/ */}
+      {/* {NotificationComponent}
       <button
         onClick={() =>
           triggerNotification({
@@ -55,7 +61,7 @@ function App() {
         }
       >
         Show sucesss
-      </button>
+      </button> */}
     </>
   );
 }
